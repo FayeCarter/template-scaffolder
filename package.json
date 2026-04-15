@@ -1,0 +1,14 @@
+{
+ "name": "create-internal-app",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "create-internal-app": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "prompts": "^2.4.2"
+  }
+}
