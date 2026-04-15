@@ -30,8 +30,8 @@ async function main() {
 
   try {
     execSync(`git clone --depth=1 ${repoUrl} ${response.projectName}`, { stdio: 'inherit' });
-    execSync(`rm -rf ${response.projectName}/.git ${response.projectName}/internal-scaffolder`, { stdio: 'inherit' });
-    execSync(`rm -rf ${response.projectName}/.git ${response.projectName}/internal-scaffolder`, { stdio: 'inherit' });console.log("✅ Project created! Running install...");
+    execSync(`rm -rf ${response.projectName}/.git`, { stdio: 'inherit' });
+    console.log("✅ Project created! Running install...");
 
     execSync(`cd ${response.projectName} && npm install`, { stdio: 'inherit' });
 
